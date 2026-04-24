@@ -1,0 +1,33 @@
+[package]
+name = "mi-unlock-mac"
+version = "0.2.0"
+edition = "2021"
+description = "macOS helpers for Mi Community token capture and timed bootloader apply (Rust port)."
+
+[[bin]]
+name = "get-tokens"
+path = "src/bin/get_tokens.rs"
+
+[[bin]]
+name = "apply-unlock"
+path = "src/bin/apply_unlock.rs"
+
+[[bin]]
+name = "mi-menu"
+path = "src/bin/mi_menu.rs"
+
+[dependencies]
+anyhow = "1"
+crossterm = "0.28"
+chrono = "0.4"
+chrono-tz = "0.10"
+clap = { version = "4", features = ["derive"] }
+dirs = "5"
+hex = "0.4"
+rand = "0.8"
+ratatui = "0.29"
+reqwest = { version = "0.12", features = ["blocking", "json"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde_json = "1"
+sha1 = "0.10"
+webbrowser = "1"

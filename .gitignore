@@ -1,0 +1,6 @@
+/target/
+**/.mi-unlock-build-stamp
+token.txt
+timeshift.txt
+.env
+.DS_Store
